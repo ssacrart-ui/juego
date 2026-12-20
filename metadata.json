@@ -1,0 +1,8 @@
+{
+  "name": "Dekálogos",
+  "description": "Viaje 3D interactivo por los ocho grandes géneros bíblicos y paisajes de Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
